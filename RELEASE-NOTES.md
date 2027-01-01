@@ -1,7 +1,28 @@
 # SlopBlock release notes
 
-By Prateek. Newest first. Store links will be added to the README
-when each listing is approved.
+By Prateek. Newest first.
+
+## 0.7.6
+
+Live on Microsoft Edge Add-ons:
+https://microsoftedge.microsoft.com/addons/detail/slopblock/jonpimellblgphmenioigapehhllgpeb
+
+Download: https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.6
+
+- Trained on 12,704 labelled titles and tested on 140,359 unseen
+  rows, then at million scale on 1,043,111 rows in total.
+- Precision 99.95% and recall 77.4% on the unseen labelled test.
+  Only 2 false flags in 36,855 human titles.
+- Human AI news, review and tutorial channels are protected, so
+  channels covering AI tools are no longer flagged as slop.
+- Official announcements from channels such as OpenAI and Google
+  DeepMind are no longer flagged. Impersonators still are.
+- Hover preview no longer plays over blurred or hidden videos.
+- Cleaner cards: the on-card Not AI button was removed. Correct a
+  wrong flag with Always allow in the popup.
+- Check for updates button in settings, refined settings page,
+  first run welcome card, faster scans on old laptops.
+- Firefox store listing is in review. Chrome is not submitted yet.
 
 ## 0.7.3
 

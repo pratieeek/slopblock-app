@@ -11,7 +11,7 @@ so you can choose what deserves your time.
 
 **Local by default · No account · No tracking · By Prateek**
 
-Version 0.7.3 · Firefox, Edge and Chrome packages prepared
+Version 0.7.6 · Live on Microsoft Edge · Firefox in review
 
 [Install](#install) · [How it works](#how-it-works) ·
 [Screenshots](#screenshots) · [Privacy](#privacy) · [Terms](TERMS.md) · [FAQ](#faq) ·
@@ -83,20 +83,25 @@ flagged, raise it. If slop slips through, lower it.
 
 ## Install
 
-> **Download v0.7.3 now** from this repository's Releases page.
-> Firefox and Edge store listings are in review. Do not install
+> **Microsoft Edge users: install from the official store.**
+> [Get SlopBlock on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/slopblock/jonpimellblgphmenioigapehhllgpeb)
+> The store version updates automatically. Do not install
 > SlopBlock from any other site claiming to offer it.
+
+For other browsers, download **v0.7.6** from this repository's
+Releases page. The Firefox store listing is in review.
 
 | Browser | Download |
 | --- | --- |
-| Chrome, Brave and other Chromium browsers | [slopblock-chrome-0.7.3.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.3/slopblock-chrome-0.7.3.zip) |
-| Microsoft Edge | [slopblock-edge-0.7.3.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.3/slopblock-edge-0.7.3.zip) |
-| Firefox | [slopblock-firefox-0.7.3.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.3/slopblock-firefox-0.7.3.zip) |
-| All packages and checksums | [Release v0.7.3](https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.3) |
+| Microsoft Edge (recommended) | [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/slopblock/jonpimellblgphmenioigapehhllgpeb) |
+| Microsoft Edge (manual zip) | [slopblock-edge-0.7.6.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.6/slopblock-edge-0.7.6.zip) |
+| Chrome, Brave and other Chromium browsers | [slopblock-chrome-0.7.6.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.6/slopblock-chrome-0.7.6.zip) |
+| Firefox | [slopblock-firefox-0.7.6.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.6/slopblock-firefox-0.7.6.zip) |
+| All packages and checksums | [Release v0.7.6](https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.6) |
 
 ### Install the download
 
-**Chrome, Brave or Edge:**
+**Chrome, Brave or Edge (manual zip):**
 
 1. Download the zip for your browser and unzip it.
 2. Open `chrome://extensions` (Edge: `edge://extensions`).
@@ -113,6 +118,37 @@ permanent install, wait for the Firefox Add-ons listing.
 Firefox needs version **140 or newer**. Firefox may also ask you to
 allow SlopBlock on youtube.com in its permission settings. That is
 normal: Firefox treats site access as opt in.
+
+## Trained and tested on real data
+
+SlopBlock is not guessing from a handful of examples. Its scoring
+was built and measured on public, labelled YouTube data. No user
+data, watch history or private information was used.
+
+| Stage | Data used | Result |
+| --- | --- | --- |
+| Training set | 12,704 labelled titles: 3,349 AI slop and 9,355 human, from 824 AI channels and human creators | The model learns which title and channel patterns mean slop, and which mean a real person |
+| Holdout test | 2,472 titles the model never trained on, split by channel so no channel appears in both sets | Precision 99.8%, recall 84.8% at the default sensitivity of 40 |
+| Unseen test | 140,359 public rows never used for training, including 41,811 labelled titles | Precision 99.95%, recall 77.4%, with only 2 false flags in 36,855 human titles |
+| Million scale test | 1,043,111 rows scored in total, including a held out pool of 998,828 titles | False flags on human AI news and review channels were found and fixed in v0.7.6 |
+
+What the numbers mean, in plain words:
+
+- **Precision** is how often a flag is right. At 99.95%, almost
+  every flagged video in the unseen test really was AI slop.
+- **Recall** is how much slop is caught. At 77 to 85%, most slop
+  is caught, but slop with a clean, normal title can still pass.
+  That is why Report AI, thumbnail signals, robot voice checks and
+  the optional community blocklist exist.
+- Human reviews, tutorials, news and comparisons about AI are
+  protected on purpose. A person testing Sora should not be
+  treated like a faceless AI channel.
+
+The model keeps improving in weekly rounds: new labelled data,
+community votes with manual approval, and a fresh holdout test
+before every release. A bigger model that scored worse on the
+million row test was rejected, not shipped. Numbers first,
+marketing second.
 
 ## Your controls
 
