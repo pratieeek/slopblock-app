@@ -25,6 +25,8 @@ Download: https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.3
   first-run welcome card. Label mode is still the calm start.
 - Shorts: newer Shorts card titles are scored, and Hide mode
   auto-skip only fires for the Short actually on screen.
+- Settings: cleaner layout and a **Check for updates** button.
+  It checks only when you press it and sends nothing about you.
 
 ## 0.7.2
 
