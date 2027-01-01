@@ -83,25 +83,32 @@ flagged, raise it. If slop slips through, lower it.
 
 ## Install
 
-> **Store links are not live yet.** Packages for Firefox, Edge and
-> Chrome are prepared and will be linked here after each store
-> approves them. Do not install SlopBlock from any other site
-> claiming to offer it.
+> **Download v0.7.2 now** from this repository's Releases page.
+> Firefox and Edge store listings are in review. Do not install
+> SlopBlock from any other site claiming to offer it.
 
-| Browser | Status |
+| Browser | Download |
 | --- | --- |
-| Firefox Add-ons | Coming soon |
-| Microsoft Edge Add-ons | Coming soon |
-| Chrome Web Store | Coming soon |
-| Direct download | Will be attached to this repository's Releases page when a public release is approved |
+| Chrome, Brave and other Chromium browsers | [slopblock-chrome-0.7.2.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.2/slopblock-chrome-0.7.2.zip) |
+| Microsoft Edge | [slopblock-edge-0.7.2.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.2/slopblock-edge-0.7.2.zip) |
+| Firefox | [slopblock-firefox-0.7.2.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.2/slopblock-firefox-0.7.2.zip) |
+| All packages and checksums | [Release v0.7.2](https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.2) |
 
-When a store link appears here:
+### Install the download
 
-1. Open the link for your browser.
-2. Click **Add** or **Install**.
-3. Open YouTube and refresh the page.
-4. Click the SlopBlock icon and keep **Label** mode for your first
+**Chrome, Brave or Edge:**
+
+1. Download the zip for your browser and unzip it.
+2. Open `chrome://extensions` (Edge: `edge://extensions`).
+3. Turn on **Developer mode**.
+4. Click **Load unpacked** and choose the unzipped folder.
+5. Open YouTube, refresh, and keep **Label** mode for your first
    few days.
+
+**Firefox:** the store listing is in review. The zip can be loaded
+for testing from `about:debugging` with **Load Temporary Add-on**,
+but Firefox removes temporary add-ons when it restarts. For a
+permanent install, wait for the Firefox Add-ons listing.
 
 Firefox needs version **140 or newer**. Firefox may also ask you to
 allow SlopBlock on youtube.com in its permission settings. That is

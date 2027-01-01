@@ -5,7 +5,9 @@ when each listing is approved.
 
 ## 0.7.2
 
-Current prepared release. Not yet published to any store.
+Downloadable release. Firefox and Edge store listings are in review.
+
+Download: https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.2
 
 - Scores YouTube home, search, sidebar and Shorts video cards from
   0 to 100 on your device, using title and channel signals, AI tool
