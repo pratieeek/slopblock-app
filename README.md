@@ -14,7 +14,7 @@ so you can choose what deserves your time.
 Version 0.7.2 · Firefox, Edge and Chrome packages prepared
 
 [Install](#install) · [How it works](#how-it-works) ·
-[Screenshots](#screenshots) · [Privacy](#privacy) · [FAQ](#faq) ·
+[Screenshots](#screenshots) · [Privacy](#privacy) · [Terms](TERMS.md) · [FAQ](#faq) ·
 [Get help](#feedback-and-support)
 
 <img src="media/slopblock-slideshow.gif" alt="SlopBlock screenshots showing a flagged video, the Not AI button and the popup controls" width="820">
@@ -125,7 +125,7 @@ normal: Firefox treats site access as opt in.
 
 ## Privacy
 
-Plain English summary. Full policy: [privacy.html](privacy.html)
+Plain English summary. Full policy: [PRIVACY.md](PRIVACY.md) · [privacy.html](privacy.html) · [Terms and Conditions](TERMS.md)
 
 - **Local by default.** With community mode off and no email
   signup, SlopBlock makes no network calls.
@@ -144,6 +144,14 @@ Plain English summary. Full policy: [privacy.html](privacy.html)
   settings.
 - **Permissions:** `storage` and `alarms`, plus YouTube pages.
   Community server access is asked for only if you enable it.
+
+## Terms
+
+Easy English terms: [TERMS.md](TERMS.md) · [terms.html](terms.html)
+
+The short version: the score is a signal, not proof; report
+channels honestly; SlopBlock is not open source; and it is not
+affiliated with YouTube or Google.
 
 ## FAQ
 

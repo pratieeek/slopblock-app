@@ -3,63 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SlopBlock privacy policy</title>
+<title>SlopBlock Privacy Policy</title>
 <meta name="description" content="SlopBlock privacy policy. Local by default, no account, no tracking. Community votes and email updates are optional.">
 <style>
-  body { margin: 0; background: #101012; color: #e8e8ea;
-    font: 14px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
-  h1 { font-size: 22px; margin: 0 0 4px; }
-  h2 { font-size: 15px; margin: 28px 0 6px; color: #f5c518; }
-  p, li { font-size: 13.5px; color: #c9c9cf; }
-  ul { padding-left: 18px; margin: 6px 0; }
-  .sub { color: #9a9aa2; font-size: 12.5px; margin: 0 0 8px; }
-  a { color: #f5c518; }
+  body { margin:0; background:#101012; color:#e8e8ea; font:14px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:40px 20px 64px; }
+  nav { margin:0 0 28px; font-size:13px; }
+  nav a { margin-right:16px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:15px; margin:28px 0 6px; color:#f5c518; }
+  p,li { font-size:13.5px; color:#c9c9cf; }
+  ul { padding-left:18px; margin:6px 0; }
+  .sub { color:#9a9aa2; font-size:12.5px; }
+  a { color:#f5c518; }
+  code { color:#e8e8ea; }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid #2a2a2e; font-size:12.5px; color:#9a9aa2; }
 </style>
 </head>
 <body>
 <main>
-  <h1>SlopBlock privacy policy</h1>
-  <p class="sub">By Prateek. Last updated 1 January 2027. Plain English, no tricks.</p>
-
-  <h2>Local by default</h2>
-  <p>SlopBlock scores YouTube videos on your device. With community mode off
-  and no email signup, the extension makes no network calls. It has no
-  account, no analytics and no tracking. Settings, channel lists, votes
-  and counters stay in your browser.</p>
-
-  <h2>Optional community mode</h2>
-  <p>Off by default. If you turn it on, SlopBlock downloads a weekly list of
-  manually approved AI-slop channels. If you press Report or vote, it sends
-  only that channel, a reason or vote code and a coarse score. It never
-  sends video titles, video IDs, watch history or your YouTube account.
-  Reporter identity is stored only as a salted hash. Reports are kept up to
-  180 days.</p>
-
-  <h2>Optional email updates</h2>
-  <p>Off by default, never required to use SlopBlock, and the consent box is
-  never pre-ticked. If you subscribe, we store only:</p>
+  <nav><a href="https://github.com/pratieeek/slopblock-app">SlopBlock</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a></nav>
+  <h1>SlopBlock Privacy Policy</h1>
+  <p class="sub">By Prateek. Last updated 1 January 2027.</p>
+  <p>This policy is written in easy English. It explains what data SlopBlock uses, what it never collects, and the choices you have. Please also read the <a href="terms.html">Terms and Conditions</a>.</p>
+  <h2>The short version</h2>
   <ul>
-    <li>your email address,</li>
-    <li>the topics you ticked yourself (never guessed from videos you watch),</li>
-    <li>when you consented and the consent version.</li>
+  <li><strong>Local by default.</strong> Scoring happens on your device.</li>
+  <li><strong>No account.</strong> You never need to sign up to use SlopBlock.</li>
+  <li><strong>No tracking.</strong> No analytics, no advertising, no tracking cookies.</li>
+  <li><strong>Optional extras stay optional.</strong> Community mode and email updates are off by default and only work if you turn them on.</li>
+  <li><strong>Your data is never sold.</strong></li>
   </ul>
-  <p>This is kept in a separate table, never linked to your reports, votes,
-  watching or YouTube account. Your email is never sold or shared. It is
-  used only to send updates about your picked topics.</p>
-  <p>You can update your topics or unsubscribe anytime in SlopBlock settings.
-  Unsubscribing deletes your email from the server. Subscriber emails are
-  also deleted after 24 months without refreshed consent.</p>
-
-  <h2>What is never stored</h2>
-  <p>IP addresses, user agents, video titles, video IDs, watch history,
-  YouTube account details and free-text reports are not stored by this
-  service. Cloudflare, which hosts the server, processes network metadata
-  to route requests; that is outside this app's storage.</p>
-
-  <h2>Contact and deletion</h2>
-  <p>Unsubscribe in settings deletes your email instantly. For anything else,
-  contact Prateek through the SlopBlock listing or repository.</p>
+  <h2>1. Data that stays on your device</h2>
+  <p>SlopBlock reads video cards on YouTube pages you open: title, channel name, and weak thumbnail or caption style signals. This is used only to calculate the score on your device.</p>
+  <p>These stay in your browser and are not sent anywhere:</p>
+  <ul>
+  <li>your settings and sensitivity choice;</li>
+  <li>your block list and always-allow list;</li>
+  <li>your local votes and counters;</li>
+  <li>video titles, video IDs and captions that were checked.</li>
+  </ul>
+  <p>With community mode off and no email signup, SlopBlock makes no network calls.</p>
+  <h2>2. Optional community mode</h2>
+  <p>Community mode is off by default. If you turn it on:</p>
+  <ul>
+  <li>SlopBlock downloads a weekly list of manually approved AI-slop channels from the SlopBlock server.</li>
+  <li>Only when you press <strong>Report AI</strong> or vote does it send: the channel, a reason or vote code, and a coarse score bucket.</li>
+  <li>It never sends video titles, video IDs, watch history, or your YouTube account details.</li>
+  <li>Reporter identity is stored only as a salted hash, so reports from the same person can be counted once without knowing who they are.</li>
+  <li>Reports and votes are kept for up to 180 days, then deleted by the weekly cleanup.</li>
+  </ul>
+  <p>You can turn community mode off at any time in settings. Local blocking and allowing keep working without it.</p>
+  <h2>3. Optional email updates</h2>
+  <p>Email updates are off by default, are never required, and the consent box is never pre-ticked.</p>
+  <p>If you subscribe, the server stores only:</p>
+  <ul>
+  <li>your email address;</li>
+  <li>the topics you ticked yourself (never guessed from videos you watch, reports or votes);</li>
+  <li>when you consented, and the consent version.</li>
+  </ul>
+  <p>Email data is kept in a separate table. It is never linked to your reports, votes, watching or YouTube account. It is used only to send updates about your picked topics. It is never sold or shared for advertising.</p>
+  <p>You can update your topics, or unsubscribe and delete your email, at any time in SlopBlock settings. Unsubscribing deletes your email from the server. Subscriber emails are also deleted after 24 months without refreshed consent.</p>
+  <h2>4. What is never collected</h2>
+  <p>The SlopBlock service does not store:</p>
+  <ul>
+  <li>IP addresses or user agents;</li>
+  <li>video titles, video IDs or watch history;</li>
+  <li>YouTube account details or passwords;</li>
+  <li>free-text reports;</li>
+  <li>location data.</li>
+  </ul>
+  <p>SlopBlock has no analytics and sets no tracking cookies.</p>
+  <h2>5. Service providers</h2>
+  <p>SlopBlock uses a small number of providers only to run the service:</p>
+  <ul>
+  <li><strong>Cloudflare</strong> hosts the optional community and email server. Like any host, Cloudflare processes network metadata to route requests. That routing data is outside SlopBlock&#x27;s own storage.</li>
+  <li><strong>GitHub</strong> hosts the public SlopBlock page, privacy policy, terms and issue tracker. If you open an issue, GitHub&#x27;s own privacy policy applies to that.</li>
+  <li><strong>Browser stores</strong> (such as Firefox Add-ons, Microsoft Edge Add-ons or the Chrome Web Store) handle installation and updates. Their privacy policies apply to that.</li>
+  </ul>
+  <p>No provider is given your email or reports for advertising.</p>
+  <h2>6. Security</h2>
+  <ul>
+  <li>Community and email data is sent over HTTPS.</li>
+  <li>Reports use hashed reporter identity, rate limits and manual review before any channel reaches the public blocklist.</li>
+  <li>Email manage tokens are stored only as hashes.</li>
+  <li>The extension asks only for the permissions it needs: <code>storage</code> and <code>alarms</code>, YouTube pages, and, only if you enable it, access to the community server.</li>
+  </ul>
+  <p>No system is perfect. If you find a security problem, please open an issue titled <code>Security</code> in the public repository, without exploit details or private data, and wait for a reply.</p>
+  <h2>7. Your choices and rights</h2>
+  <p>You can at any time:</p>
+  <ul>
+  <li>turn community mode off;</li>
+  <li>clear your local lists and settings by removing the extension or clearing its browser storage;</li>
+  <li>update your email topics, or unsubscribe and delete your email, in settings;</li>
+  <li>ask what email data is stored about you, or ask for it to be deleted, by opening an issue in the public repository. Please do not post your full email address or other personal information in a public issue; say that you need a private way to confirm it.</li>
+  </ul>
+  <h2>8. Children</h2>
+  <p>SlopBlock is a general tool for YouTube users. Email updates should only be used by someone old enough to consent to email updates where they live. If a child&#x27;s email was subscribed by mistake, unsubscribe in settings to delete it, or ask through the public repository.</p>
+  <h2>9. Changes to this policy</h2>
+  <p>This policy may be updated when SlopBlock changes. The new version will be posted in this repository with a new &quot;last updated&quot; date. Important changes will also be noted in the release notes.</p>
+  <h2>10. Contact</h2>
+  <p>Questions about privacy: please open an issue in the public SlopBlock repository. Please do not post personal information, passwords or private account details in an issue.</p>
+  <footer>SlopBlock by Prateek. Independent project, not affiliated with YouTube or Google.</footer>
 </main>
 </body>
 </html>
