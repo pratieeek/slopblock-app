@@ -1,144 +1,206 @@
+<div align="center">
+
+<img src="media/icon128.png" alt="SlopBlock icon" width="88">
+
 # SlopBlock
 
-<img src="media/icon128.png" alt="SlopBlock icon" width="72">
+### See less AI slop on YouTube.
 
-**Auto label, blur or hide AI slop on YouTube and Shorts.**
+SlopBlock labels, blurs or hides likely AI-generated videos and Shorts,
+so you can choose what deserves your time.
 
-Local by default. No account, no tracking. Optional community votes
-and email updates, both off by default.
+**Local by default · No account · No tracking · By Prateek**
 
-By Prateek · Version 0.7.2
+Version 0.7.2 · Firefox, Edge and Chrome packages prepared
 
-![SlopBlock slideshow of real screenshots](media/slopblock-slideshow.gif)
+[Install](#install) · [How it works](#how-it-works) ·
+[Screenshots](#screenshots) · [Privacy](#privacy) · [FAQ](#faq) ·
+[Get help](#feedback-and-support)
 
-The GIF above is a slideshow of real screenshots, not a screen
-recording. Nothing in the screenshots is mocked up.
+<img src="media/slopblock-slideshow.gif" alt="SlopBlock screenshots showing a flagged video, the Not AI button and the popup controls" width="820">
 
-> This repository is the public home for SlopBlock: screenshots,
-> privacy policy, release notes and support. It does not contain
-> source code. SlopBlock is not open source. See
-> [Licence](#licence) below.
+<sub>Slideshow made from real screenshots. Nothing is mocked up.</sub>
+
+</div>
+
+> **New here? Start with Label mode.** It only adds a small badge.
+> Nothing is hidden until you choose Blur or Hide.
+
+## What SlopBlock does
+
+YouTube is filling up with faceless AI videos, robot voices and
+copied Shorts. SlopBlock checks each video card on your device and
+gives it a score from **0 to 100**.
+
+- **High score:** strong signs of AI slop. The badge shows why.
+- **Low score:** left alone.
+- **You decide:** label it, blur it, hide it, report it, or mark it
+  **Not AI**.
+
+It works on YouTube home, search, the sidebar and Shorts. Human
+reviews, tutorials and comparisons about AI are protected, so a
+person testing Sora is not treated like a faceless AI channel.
+
+## How it works
+
+1. **SlopBlock reads the video card.** Title, channel name and weak
+   thumbnail style signals are checked on your device.
+2. **It scores the signs.** For example: the video calls itself AI
+   generated, uses an AI tool name, hashtags itself `#ai`, or comes
+   from a faceless automation style channel.
+3. **You stay in control.** Hover a badge to see the reasons. Use
+   **Report AI** or **Not AI** to correct it in one click. Both have
+   Undo.
+
+The score is a signal, not proof. SlopBlock never claims a video is
+certainly AI.
+
+## Choose your mode
+
+| Mode | Best for | What happens |
+| --- | --- | --- |
+| **Label** | First week, careful users | A small badge shows the score. Nothing is hidden. |
+| **Blur** | Cleaner feed, still curious | Flagged thumbnails blur until you hover them. |
+| **Hide** | Cleanest feed | Flagged video cards are removed. In the Shorts player, it moves to the next Short. |
+
+**Sensitivity:** 20 to 80, default **40**.
+Lower catches more, with more false alarms. If good videos get
+flagged, raise it. If slop slips through, lower it.
 
 ## Screenshots
 
-| Blurred with badge and Not AI button | Not AI clears the flag, with Undo |
+| Flagged video, blurred, with Not AI | Not AI clears it, with Undo |
 | --- | --- |
-| ![Flagged video blurred, badge 68, Not AI button](media/01-blur-badge-not-ai.png) | ![Flag cleared after Not AI, Undo toast](media/02-not-ai-allow-undo.png) |
+| ![Flagged video blurred with a score badge and Not AI button](media/01-blur-badge-not-ai.png) | ![Flag cleared after pressing Not AI, with an Undo option](media/02-not-ai-allow-undo.png) |
 
-| Popup controls | Human tutorial left alone |
+| Simple popup controls | Human tutorial left alone |
 | --- | --- |
-| ![SlopBlock popup with Label, Blur and Hide modes](media/03-popup-controls.png) | ![Human Sora tutorial and review, not flagged](media/04-human-tutorial-not-flagged.png) |
+| ![SlopBlock popup with Label, Blur and Hide modes](media/03-popup-controls.png) | ![A human Sora tutorial and review with no flag](media/04-human-tutorial-not-flagged.png) |
 
 | Badge in search results |
 | --- |
-| ![Badge on a flagged result in YouTube search](media/05-search-badge.png) |
-
-## What it does
-
-SlopBlock reads the title and channel name of every video card on
-YouTube (home, search, sidebar and Shorts) and gives it a score
-from 0 to 100, on your device.
-
-Signals it looks for:
-
-- The video says it is AI generated, AI voice, or AI narration, or
-  hashtags itself `#ai`, `#aivideo`, `#aiart` and similar
-- AI tool names such as Sora, Veo, Gemini Omni, Kling, Seedance,
-  Hailuo, Dreamina, Higgsfield, Grok Imagine and ElevenLabs
-- Brainrot and faceless automation channel patterns
-- A small learned title-pattern model trained on public labelled
-  data. Its contribution is capped, so it can never flag a clean
-  human title alone
-- Clickbait listicles, hashtag stuffing, emoji spam and all caps
-  titles
-- Thumbnail style signals, checked locally on your device. Weak on
-  purpose and capped, so a thumbnail alone can never flag a video
-- Captions on a watch page that read like robot voice. No audio is
-  captured and caption text stays in memory
-- Shorts shelves and the Shorts player, labelled, blurred or hidden
-  like normal videos. In Hide mode the player moves to the next
-  Short
-
-Human coverage is protected. Reviews, tutorials, comparisons and
-documentaries about AI get their score lowered, so a person testing
-Sora is not flagged like a faceless AI channel.
-
-You stay in control:
-
-- **Report AI button** on video cards. One click blocks the channel
-  locally, with an Undo toast.
-- **Not AI button** on flagged videos. One click always-allows the
-  channel and clears the badge at once, with Undo. Allow wins over
-  block and community lists on your device.
-- **Block or always allow a channel** from the popup, or edit both
-  lists in settings. Lists live only in your browser.
-- **Skip sponsor chapters (optional, off by default).** Uses chapter
-  timestamps in the description, for example `05:00 Sponsor`, and
-  seeks past that chapter. No timestamps means no skip.
-
-## Modes
-
-| Mode | What happens |
-| --- | --- |
-| **Label** | A badge shows the score. Hover it to see the reasons. |
-| **Blur** | The thumbnail is blurred until you hover it. |
-| **Hide** | The video card is removed from the page. |
-
-Sensitivity slider: 20 to 80, default 40. Lower catches more, with
-more false alarms.
+| ![SlopBlock badge on a flagged result in YouTube search](media/05-search-badge.png) |
 
 ## Install
 
-> Store links are not live yet. This section will be updated with
-> real links when each listing is approved. Do not install
-> SlopBlock from any other site claiming to offer it.
+> **Store links are not live yet.** Packages for Firefox, Edge and
+> Chrome are prepared and will be linked here after each store
+> approves them. Do not install SlopBlock from any other site
+> claiming to offer it.
 
 | Browser | Status |
 | --- | --- |
-| Firefox Add-ons | Coming soon, link to be added after approval |
-| Microsoft Edge Add-ons | Coming soon, link to be added after approval |
-| Chrome Web Store | Coming soon, link to be added after approval |
-| Direct download | Release packages will be attached to the Releases page of this repository when a public release is approved |
+| Firefox Add-ons | Coming soon |
+| Microsoft Edge Add-ons | Coming soon |
+| Chrome Web Store | Coming soon |
+| Direct download | Will be attached to this repository's Releases page when a public release is approved |
 
-Firefox note: Firefox 140 or newer is required. You may also need
-to grant SlopBlock access to youtube.com in its permission
-settings, because Firefox treats site access as opt in.
+When a store link appears here:
+
+1. Open the link for your browser.
+2. Click **Add** or **Install**.
+3. Open YouTube and refresh the page.
+4. Click the SlopBlock icon and keep **Label** mode for your first
+   few days.
+
+Firefox needs version **140 or newer**. Firefox may also ask you to
+allow SlopBlock on youtube.com in its permission settings. That is
+normal: Firefox treats site access as opt in.
+
+## Your controls
+
+- **Report AI:** hover a video card and click Report AI. The channel
+  is blocked on your device, with Undo.
+- **Not AI:** shown on flagged videos. One click always allows the
+  channel and clears the badge at once, with Undo. Your allow list
+  wins over every other list on your device.
+- **Block or allow a channel:** use the popup, or edit both lists in
+  settings. Lists stay in your browser.
+- **Skip sponsor chapters:** optional and off by default. It only
+  works when the creator added timestamps such as `05:00 Sponsor`
+  in the description. No timestamps means no skip. It is not
+  SponsorBlock and has no sponsor database.
+- **Robot voice check:** captions on a watch page can add a warning
+  sign. No audio is recorded and caption text stays in memory.
 
 ## Privacy
 
 Plain English summary. Full policy: [privacy.html](privacy.html)
 
-- Local by default. With community mode off and no email signup,
-  the extension makes no network calls.
-- No account, no analytics, no tracking. Settings, channel lists,
-  votes and counters stay in your browser.
-- Community mode is optional and off by default. If you turn it on,
-  SlopBlock downloads a weekly list of manually approved AI slop
-  channels. If you press Report or vote, only that channel, a
-  reason or vote code and a coarse score are sent. No video title,
-  video ID, watch history or YouTube account is ever sent.
-- Email updates are optional and off by default. The consent box is
-  never pre-ticked. Your email and the topics you ticked are kept
-  separate from watching, reports and votes, are never sold, and
-  you can unsubscribe and delete your email anytime in settings.
-- Permissions: `storage` and `alarms`, plus YouTube pages.
-  Community server access is an optional permission requested only
-  if you enable it.
+- **Local by default.** With community mode off and no email
+  signup, SlopBlock makes no network calls.
+- **No account, no analytics, no tracking.** Settings, channel
+  lists, votes and counters stay in your browser.
+- **Community mode is optional and off by default.** If you turn
+  it on, SlopBlock downloads a weekly list of manually approved AI
+  slop channels. If you press Report or vote, only that channel, a
+  reason or vote code and a coarse score are sent. Your video
+  titles, video IDs, watch history and YouTube account are never
+  sent.
+- **Email updates are optional and off by default.** The consent
+  box is never pre-ticked. Your email and the topics you tick are
+  kept separate from watching, reports and votes, are never sold,
+  and you can unsubscribe and delete your email anytime in
+  settings.
+- **Permissions:** `storage` and `alarms`, plus YouTube pages.
+  Community server access is asked for only if you enable it.
+
+## FAQ
+
+### Does SlopBlock prove a video is AI?
+
+No. It shows a score based on visible signs, with reasons on hover.
+Treat it as a warning label, not a verdict.
+
+### A human video got flagged. What do I do?
+
+Click **Not AI** on the video. That channel is always allowed on
+your device from then on. In Hide mode the card is gone, so switch
+to Label mode to correct it, or allow the channel from the popup.
+You can also raise the sensitivity slider.
+
+### AI slop got through. Why?
+
+Slop with a clean title, normal thumbnail and human sounding voice
+can pass. Lower the sensitivity slider, or click **Report AI** to
+block that channel.
+
+### Does it work on Shorts?
+
+Yes. Shorts shelves and the Shorts player are labelled, blurred or
+hidden like normal videos.
+
+### Does it slow YouTube down?
+
+Checks run locally on video cards as they appear. There is no
+account check and, by default, no network call.
+
+### Does it upload my watch history?
+
+No. Watch history, video titles and video IDs are never sent.
+Community reports send channel information only, and only if you
+turn community mode on and press Report or vote.
+
+### Why is there no source code here?
+
+This repository is SlopBlock's public home: screenshots, privacy
+policy, release notes and support. The source is private and
+SlopBlock is not open source. See [Licence](#licence).
+
+### Where do I report a bug or a wrong flag?
+
+Use the Issues tab. The templates ask for the few details that make
+a fix possible.
 
 ## Honest limits
 
-- The score is a signal, not proof that a video is AI. SlopBlock
-  never claims certainty.
 - Thumbnail and caption checks are style signals, not proof. Both
-  are capped and need other signals to flag a video.
-- Slop with a clean title, normal thumbnail and human voice can
-  still pass.
-- Sponsor skip only works when the creator added timestamps. It is
-  not SponsorBlock and has no community database.
+  are capped, so neither can flag a video alone.
+- Clean titled slop can still pass. No title based tool catches
+  everything.
+- Sponsor skip needs creator timestamps.
 - YouTube changes its page layout often, so card detection may
   need updates.
-- In Hide mode a flagged card is gone, so switch to Label to
-  correct a false flag, or allow the channel from the popup.
 
 ## Release notes
 
@@ -148,32 +210,30 @@ See [RELEASE-NOTES.md](RELEASE-NOTES.md).
 
 Please use the Issues tab of this repository.
 
-Good reports include:
+A helpful report includes:
 
-- Browser name and version, and your SlopBlock version
+- Your browser name and version, and your SlopBlock version
 - What you expected, and what happened instead
-- For a wrong flag: the channel name, the score, the reasons shown
-  when you hover the badge, and your sensitivity setting
+- For a wrong flag: channel name, score, badge reasons and your
+  sensitivity setting
 - A screenshot of the video card, with anything personal cropped
   out
 
-Please do not post personal information, passwords, or private
-account details in an issue. Reports about a channel help most
-when they name the channel, not just one video.
+Please do not post personal information, passwords or private
+account details in an issue.
 
-Security problems: please open an issue titled `Security` without
-posting exploit details or private data, and wait for a reply
-before sharing more.
+Security problem? Open an issue titled `Security` without exploit
+details or private data, and wait for a reply before sharing more.
 
 ## Licence
 
 Copyright (c) 2027 Prateek. All rights reserved.
 
 SlopBlock is not open source. This repository contains
-documentation, screenshots and release information only. No
-licence is granted to use, copy, modify, distribute or reverse
-engineer the SlopBlock extension or server, except to install and
-use the official release packages for your own personal use.
+documentation, screenshots and release information only. No licence
+is granted to use, copy, modify, distribute or reverse engineer the
+SlopBlock extension or server, except to install and use official
+release packages for your own personal use.
 
 SlopBlock is an independent project by Prateek. It is not made by,
 endorsed by, or affiliated with YouTube or Google.
