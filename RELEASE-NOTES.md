@@ -3,6 +3,29 @@
 By Prateek. Newest first. Store links will be added to the README
 when each listing is approved.
 
+## 0.7.3
+
+Downloadable release. Firefox and Edge store listings for 0.7.2 are
+in review; 0.7.3 will be submitted as the next store update.
+
+Download: https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.3
+
+- Hover preview no longer plays over blurred or hidden flagged
+  videos. Hover only peeks at the static thumbnail.
+- Removed the on-card Not AI button for a cleaner card. Correct a
+  wrong flag with **Always allow** in the popup.
+- Accuracy: Hinglish AI slop phrases, acronym channel names such
+  as AIStoriesDaily, and a feed-pattern signal when the same
+  channel or title template fills the feed. News and fact-check
+  reporting on AI videos is protected.
+- Speed: scans run at idle time, the observer ignores SlopBlock's
+  own badges, and thumbnail checks reuse one canvas.
+- UI: popup score bar with plain reasons, sensitivity labelled
+  strict, balanced or relaxed, a settings Start here card, and a
+  first-run welcome card. Label mode is still the calm start.
+- Shorts: newer Shorts card titles are scored, and Hide mode
+  auto-skip only fires for the Short actually on screen.
+
 ## 0.7.2
 
 Downloadable release. Firefox and Edge store listings are in review.

@@ -11,13 +11,13 @@ so you can choose what deserves your time.
 
 **Local by default · No account · No tracking · By Prateek**
 
-Version 0.7.2 · Firefox, Edge and Chrome packages prepared
+Version 0.7.3 · Firefox, Edge and Chrome packages prepared
 
 [Install](#install) · [How it works](#how-it-works) ·
 [Screenshots](#screenshots) · [Privacy](#privacy) · [Terms](TERMS.md) · [FAQ](#faq) ·
 [Get help](#feedback-and-support)
 
-<img src="media/slopblock-slideshow.gif" alt="SlopBlock screenshots showing a flagged video, the Not AI button and the popup controls" width="820">
+<img src="media/slopblock-slideshow.gif" alt="SlopBlock screenshots showing flagged videos and the popup controls" width="820">
 
 <sub>Slideshow made from real screenshots. Nothing is mocked up.</sub>
 
@@ -35,7 +35,7 @@ gives it a score from **0 to 100**.
 - **High score:** strong signs of AI slop. The badge shows why.
 - **Low score:** left alone.
 - **You decide:** label it, blur it, hide it, report it, or mark it
-  **Not AI**.
+  **Always allow** it from the popup.
 
 It works on YouTube home, search, the sidebar and Shorts. Human
 reviews, tutorials and comparisons about AI are protected, so a
@@ -49,8 +49,8 @@ person testing Sora is not treated like a faceless AI channel.
    generated, uses an AI tool name, hashtags itself `#ai`, or comes
    from a faceless automation style channel.
 3. **You stay in control.** Hover a badge to see the reasons. Use
-   **Report AI** or **Not AI** to correct it in one click. Both have
-   Undo.
+   **Report AI** to block a channel, or **Always allow** in the
+   popup to correct a wrong flag.
 
 The score is a signal, not proof. SlopBlock never claims a video is
 certainly AI.
@@ -69,9 +69,9 @@ flagged, raise it. If slop slips through, lower it.
 
 ## Screenshots
 
-| Flagged video, blurred, with Not AI | Not AI clears it, with Undo |
+| v0.7.3 live on YouTube search | v0.7.3 popup with welcome card |
 | --- | --- |
-| ![Flagged video blurred with a score badge and Not AI button](media/01-blur-badge-not-ai.png) | ![Flag cleared after pressing Not AI, with an Undo option](media/02-not-ai-allow-undo.png) |
+| ![SlopBlock v0.7.3 badges and blurred thumbnails on YouTube search, human videos left alone](media/06-v073-search.png) | ![SlopBlock v0.7.3 popup with welcome card and balanced sensitivity](media/07-v073-popup.png) |
 
 | Simple popup controls | Human tutorial left alone |
 | --- | --- |
@@ -83,16 +83,16 @@ flagged, raise it. If slop slips through, lower it.
 
 ## Install
 
-> **Download v0.7.2 now** from this repository's Releases page.
+> **Download v0.7.3 now** from this repository's Releases page.
 > Firefox and Edge store listings are in review. Do not install
 > SlopBlock from any other site claiming to offer it.
 
 | Browser | Download |
 | --- | --- |
-| Chrome, Brave and other Chromium browsers | [slopblock-chrome-0.7.2.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.2/slopblock-chrome-0.7.2.zip) |
-| Microsoft Edge | [slopblock-edge-0.7.2.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.2/slopblock-edge-0.7.2.zip) |
-| Firefox | [slopblock-firefox-0.7.2.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.2/slopblock-firefox-0.7.2.zip) |
-| All packages and checksums | [Release v0.7.2](https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.2) |
+| Chrome, Brave and other Chromium browsers | [slopblock-chrome-0.7.3.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.3/slopblock-chrome-0.7.3.zip) |
+| Microsoft Edge | [slopblock-edge-0.7.3.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.3/slopblock-edge-0.7.3.zip) |
+| Firefox | [slopblock-firefox-0.7.3.zip](https://github.com/pratieeek/slopblock-app/releases/download/v0.7.3/slopblock-firefox-0.7.3.zip) |
+| All packages and checksums | [Release v0.7.3](https://github.com/pratieeek/slopblock-app/releases/tag/v0.7.3) |
 
 ### Install the download
 
@@ -118,9 +118,8 @@ normal: Firefox treats site access as opt in.
 
 - **Report AI:** hover a video card and click Report AI. The channel
   is blocked on your device, with Undo.
-- **Not AI:** shown on flagged videos. One click always allows the
-  channel and clears the badge at once, with Undo. Your allow list
-  wins over every other list on your device.
+- **Always allow:** in the popup for the current channel. Your
+  allow list wins over every other list on your device.
 - **Block or allow a channel:** use the popup, or edit both lists in
   settings. Lists stay in your browser.
 - **Skip sponsor chapters:** optional and off by default. It only
@@ -169,10 +168,9 @@ Treat it as a warning label, not a verdict.
 
 ### A human video got flagged. What do I do?
 
-Click **Not AI** on the video. That channel is always allowed on
-your device from then on. In Hide mode the card is gone, so switch
-to Label mode to correct it, or allow the channel from the popup.
-You can also raise the sensitivity slider.
+Open the popup on that channel and click **Always allow**. That
+channel is always allowed on your device from then on. You can
+also raise the sensitivity slider.
 
 ### AI slop got through. Why?
 
