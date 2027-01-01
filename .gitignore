@@ -1,0 +1,38 @@
+# This public repo holds docs, screenshots and release notes only.
+# Source code, packages and secrets must never be committed here.
+# Release packages belong on the GitHub Releases page, not in git.
+
+# Source and build artefacts: never commit
+src/
+server/
+training/
+test/
+manifest.json
+*.js
+*.mjs
+*.py
+*.css
+*.zip
+*.crx
+*.xpi
+node_modules/
+dist/
+.wrangler/
+
+# Secrets: never commit real values
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*token*.txt
+*secret*.txt
+credentials*.json
+
+# Local and OS files
+.DS_Store
+*.log
+.idea/
+.vscode/
